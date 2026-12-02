@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Piedra, papel o tijeras</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="caja">
+        <main id="presentación">
+            <h1>Piedra, papel o tijeras</h1>
+        </main>
+        <section id="reglas">
+            <p>Ya conoces las reglas.</p>
+        </section>
+        <hr>
+        <section>
+            <form>
+                <p>Elige tu jugada:</p>
+
+                <input type="radio" id="piedra" name="juego" value="piedra" checked>
+                <label for="piedra">Piedra</label><br>
+
+                <input type="radio" id="papel" name="juego" value="papel">
+                <label for="papel">Papel</label><br>
+
+                <input type="radio" id="tijera" name="juego" value="tijera">
+                <label for="tijera">Tijera</label>
+
+                <button type="button" onclick="enviarOpcion()">Enviar</button>
+            </form>
+            <p id="mensaje"></p>
+        </section>
+    </div>
+    <script src="dom.js"></script>
+</body>
+
+</html>
