@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adivina el número</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="logo.png" type="image/png">
+</head>
+
+<body>
+    <header>
+
+    </header>
+    <div class="caja">
+        <main id="presentación">
+            <h1>Adivina el número</h1>
+        </main>
+        <section id="reglas">
+            <p>Las reglas son fáciles. El sistema seleccionaré un número al azar entre <strong>1 y 10</strong> que deberás adivinar. No
+                hay reloj. No hay obstáculos. <strong>Solo vos y tu intuición.</strong></p>
+        </section>
+        <hr>
+        <section>
+            <h1>Elegí un número: </h1>
+            <div class="cajita">
+                <input type="number" placeholder="Aquí tu número" id="numeroInput">
+                <button onClick="numeroEnviado()">Enviar</button>
+            </div>
+            
+            <p id="mensaje"></p>
+        </section>
+    </div>
+    <script src="dom.js"></script>
+</body>
+
+</html>
